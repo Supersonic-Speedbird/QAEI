@@ -45,4 +45,4 @@ Graphical results, as maps – use the cartopy package
 
 #### Declaration of Generative AI Use:
 
-Generative AI was used in the development of this codebase. OpenAI Codex was used to support code debugging, organisation, output formatting, and file management, as well as assiting in studying external libraries, published methodologies, and functions not covered in the lectures for the purpose of implmentation within this codebase. The author confirms that all intellectual content, modelling decisions, and technical work remain their own.
+Generative AI was used in the development of this codebase. OpenAI Codex was used to support code debugging, organisation, output formatting, and file management, as well as assisting in studying external libraries, published methodologies, and functions not covered in the lectures for the purpose of implmentation within this codebase. The author confirms that all intellectual content, modelling decisions, and technical work remain their own.
