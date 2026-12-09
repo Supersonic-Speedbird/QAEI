@@ -1,0 +1,41 @@
+Results_Advanced | Heathrow-Boston
+
+Annual fuel and emissions
+Annual fuel burn (kg): 10472034.6
+Annual CO2 (kg): 33091629.4
+Annual NOx (kg): 144144.915
+Annual nvPM mass (kg): 85.6073258
+Annual nvPM number (particles): 1.22990659e+21
+
+Atmospheric and health impacts
+Global ozone mass change (Tg): 0.000353491262
+Annual ozone-attributable deaths: 1.35835833
+Annual PM2.5-attributable deaths: 1.52138527
+
+Climate impacts
+CO2 climate impact (tCO2eq): 33091.6294
+NOx climate impact (tCO2eq): 5001.82856
+Contrail climate impact (tCO2eq): -1444.18396
+Flights with net cooling contrails (%): 52.0547945
+Flights with net warming contrails (%): 41.6438356
+
+Environmental costs
+CO2 environmental cost (2026 USD): 8975921.46
+NOx environmental cost (2026 USD): 1356718.34
+Contrails environmental cost (2026 USD): -391726.912
+Ozone environmental cost (2026 USD): 19119490.5
+PM2.5 environmental cost (2026 USD): 21414166.4
+Total environmental cost (2026 USD): 50474569.8
+
+SAF comparison
+SAF annual NOx (kg): 136937.67
+SAF annual nvPM number (particles): 6.14953295e+20
+SAF global ozone mass change (Tg): 0.000335816699
+SAF ozone-attributable deaths: 1.2904404
+SAF PM2.5-attributable deaths: 1.445316
+SAF environmental cost (2026 USD): 48380050.8
+Avoided environmental damage (2026 USD): 2094519.03
+Additional fuel expenditure (2026 USD): 11795925.6
+Net additional cost of switching (2026 USD): 9701406.55
+Break-even premium (USD/kg): 0.200010705
+Additional ticket price per passenger (2026 USD): 98.050984
