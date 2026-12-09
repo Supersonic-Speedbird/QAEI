@@ -45,4 +45,4 @@ down by climate (CO2, NOx, contrail) and air quality (ozone, PM2.5)
 
 #### Declaration of Generative AI Use:
 
-Generative AI was used in the development of this codebase. OpenAI Codex was used to support code debugging, organisation, output formatting, and file management, as well as assisting in studying external libraries, published methodologies, and functions not covered in the lectures for the purpose of implmentation within this codebase. The author confirms that all intellectual content, modelling decisions, and technical work remain their own.
+Generative AI was used in the development of this codebase. OpenAI Codex was used to support code debugging, organisation, output formatting, and file management, as well as assisting in studying external libraries, published methodologies, and functions not covered in the lectures for the purpose of implementation within this codebase. The author confirms that all intellectual content, modelling decisions, and technical work remain their own.
